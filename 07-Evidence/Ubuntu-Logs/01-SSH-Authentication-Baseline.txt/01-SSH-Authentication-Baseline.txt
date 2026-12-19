@@ -1,0 +1,1 @@
+Baseline inspection of Ubuntu authentication logs showed normal sudo and CRON session activity. No failed SSH authentication attempts were visible in the sampled entries.

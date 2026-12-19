@@ -1,0 +1,1 @@
+Wazuh successfully received and detected an SSH authentication success event from the Ubuntu victim endpoint. Rule ID 5715 generated a level 3 alert.

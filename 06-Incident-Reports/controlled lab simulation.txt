@@ -1,0 +1,1 @@
+A controlled SSH brute-force simulation was performed from Kali Linux against an Ubuntu endpoint. Three incorrect password attempts were generated against the dedicated test account. Ubuntu recorded the failed authentication attempts, and Wazuh successfully detected them using rules 5760 and 5503. Rule 2502 generated a level 10 alert indicating repeated password failures.
